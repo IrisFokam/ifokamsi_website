@@ -2,14 +2,14 @@
 title: "Iris Fokam Signe"
 about:
   id: intro-heading
-  template: jolla
+  template: trestles
   image-width: 20em
-  image: images/face2.jpg
+  image: images/face2.jpeg
 
 ---
 
 :::{#intro-heading}
-## Iris Fokam Signe
+
 Moved to the United States from Cameroon in 2022 to further my studies and gain work experience. Developed a deep interest in application of Data Science in Transportation, through coursework and internships.
 [Resume.](https://drive.google.com/file/d/1FcsjyoJJODjESaGeyFhS9a5816eJ5y4o/view?usp=sharing)
 

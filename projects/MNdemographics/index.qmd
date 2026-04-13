@@ -8,22 +8,12 @@ about:
   image: trend.png
 ---
 
-
 In collaboration with two classmates, my main research question for this project is "How do shifts in racial and ethnic population demographics correlate with income changes across Minnesota counties over the past decade?". Through this project, we tried to explore how economic gaps among racial and ethnic groups might affect income levels and access to economic opportunities, and by doing so, highlight any economic challenges faced by diverse communities, and provide insights for policies that promote inclusion and equity.
 
-Among our key findings were: 
-- There is a relatively bigger jump in income for Minnesotan counties from the year 2019 to 2020,
-- The degree to which the racial composition of counties with higher per capita income changes is relatively lower than that of the low per capita income counties, and
-- Overall, there as been an increase in per capita income since 2012, but the graph shows a drop from 2021 to 2022.
+Among our key findings were: - There is a relatively bigger jump in income for Minnesotan counties from the year 2019 to 2020, - The degree to which the racial composition of counties with higher per capita income changes is relatively lower than that of the low per capita income counties, and - Overall, there as been an increase in per capita income since 2012, but the graph shows a drop from 2021 to 2022.
 
-**Products**
-The GitHub repository for this project can be found [here](https://github.com/yospepin/welovemaps_project?tab=readme-ov-file). This repository contains the R code used for data cleaning, analysis, and visualization, as well as the Shiny app code that allows users to interactively explore the data. The Shiny app provides a user-friendly interface to visualize the correlations between demographic shifts and income changes across Minnesota counties.
+**Products** The GitHub repository for this project can be found [here](https://github.com/yospepin/welovemaps_project?tab=readme-ov-file). This repository contains the R code used for data cleaning, analysis, and visualization, as well as the Shiny app code that allows users to interactively explore the data. The Shiny app provides a user-friendly interface to visualize the correlations between demographic shifts and income changes across Minnesota counties.
 
 Iterative Shiny App: <https://irisfokamsi.shinyapps.io/welovemaps_shiny/>
 
-
-**Acknowledgments**
-This app was created by [Yosephine Manihuruk](https://github.com/yospepin), [Ellie Spanler](https://github.com/elliespangler) and [Iris Fokam.](https://github.com/IrisFokam)
-
-
-
+**Acknowledgments** This app was created by [Yosephine Manihuruk](https://github.com/yospepin), [Ellie Spanler](https://github.com/elliespangler) and [Iris Fokam.](https://github.com/IrisFokam)

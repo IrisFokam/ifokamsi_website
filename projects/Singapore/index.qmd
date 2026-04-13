@@ -8,6 +8,4 @@ about:
   image: coe.png
 ---
 
-
 We are analyzing transit-related data regarding Singapore and its mobility networks. Specifically, we are looking into how they implement transit oriented design and policies to discourage the use of private vehicles and promote reliance on public transit.
-

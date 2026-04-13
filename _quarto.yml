@@ -14,7 +14,7 @@ website:
       
 page-footer:
     left: |
-      &copy; Brianna Heggeseth, 2024<br>
+      &copy; Iris Fokam Signe, 2024<br>
       All content licensed under <i class='bi-badge-cc'></i>
       [(CC BY-NC-SA 4.0)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
     right: |
@@ -23,8 +23,7 @@ page-footer:
 format:
   html:
     theme:
-      - morph
-      - brand
+      - spacelab
     css: styles.css
     toc: true
 
