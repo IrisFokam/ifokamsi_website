@@ -2,16 +2,27 @@
 title: "Iris Fokam Signe"
 about:
   id: intro-heading
-  template: trestles
-  image: images/profilepic.jpg
+  template: jolla
+  image-width: 20em
+  image: images/face2.jpg
 
 ---
 
 :::{#intro-heading}
 ## Iris Fokam Signe
+Moved to the United States from Cameroon in 2022 to further my studies and gain work experience. Developed a deep interest in application of Data Science in Transportation, through coursework and internships.
+[Resume.](https://drive.google.com/file/d/1FcsjyoJJODjESaGeyFhS9a5816eJ5y4o/view?usp=sharing)
+
+## Experience
+Survey Intern <br>
+2024-2025 | Metropolitan Council Metro Transit
 
 ## Education
+BA in Data Science with Minor in Economics<br>
+2026 | Macalester College
 
 ## Contact
+Email:
+irisfokam2@gmail.com
 
 
