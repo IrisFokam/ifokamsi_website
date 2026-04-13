@@ -1,0 +1,17 @@
+---
+title: "Iris Fokam Signe"
+about:
+  id: intro-heading
+  template: trestles
+  image: images/profilepic.jpg
+
+---
+
+:::{#intro-heading}
+## Iris Fokam Signe
+
+## Education
+
+## Contact
+
+
