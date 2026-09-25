@@ -3,14 +3,26 @@ project:
   output-dir: docs
 
 website:
-  title: "Iris Fokam Signe"
+  title: "Iris Fokam"
   navbar:
     background: primary
     left:
       - href: index.qmd
         text: Home
-      - projects.qmd
+      - sidebar:projects
       - blogposts.qmd
+      
+  sidebar:
+    - id: projects
+      title: "Projects"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+      - href: school_projects.qmd
+        text: "School Projects"
+      - href: independent_projects.qmd
+        text: "Independent Projects"
       
 page-footer:
     left: |
@@ -23,7 +35,7 @@ page-footer:
 format:
   html:
     theme:
-      - spacelab
+      - flatly
     css: styles.css
     toc: true
 

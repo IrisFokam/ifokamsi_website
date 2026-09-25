@@ -4,7 +4,10 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nIncome and Racial Shifts in Minnesota\n\n\nAn R/Shiny app that visualizes how MN demographic shifts correlate with income changes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDitch the car for the bus\n\n\nAn Interplay between private and public transportation in Singapore\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nIncome and Racial Shifts in Minnesota\n\n\nAn R/Shiny app that visualizes how MN demographic shifts correlate with income changes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDitch the car for the bus\n\n\nAn Interplay between private and public transportation in Singapore\n\n\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Projects"
+    ]
   },
   {
     "objectID": "projects/MNdemographics/index.html",
@@ -25,7 +28,7 @@
     "href": "index.html",
     "title": "Iris Fokam Signe",
     "section": "",
-    "text": "Moved to the United States from Cameroon in 2022 to further my studies and gain work experience. Developed a deep interest in application of Data Science in Transportation, through coursework and internships. Resume.\n\n\nSurvey Intern  2024-2025 | Metropolitan Council Metro Transit\n\n\n\nBA in Data Science with Minor in Economics 2026 | Macalester College\n\n\n\nEmail: irisfokam2@gmail.com"
+    "text": "Developed a deep interest in application of Data Science in Transportation, through coursework and internships. Resume.\n\n\nSurvey Intern  2024-2025 | Metropolitan Council Metro Transit\n\n\n\nBA in Data Science with Minor in Economics 2026 | Macalester College\n\n\n\nEmail: irisfokam2@gmail.com"
   },
   {
     "objectID": "index.html#experience",
@@ -54,5 +57,46 @@
     "title": "Ditch the car for the bus",
     "section": "",
     "text": "We are analyzing transit-related data regarding Singapore and its mobility networks. Specifically, we are looking into how they implement transit oriented design and policies to discourage the use of private vehicles and promote reliance on public transit."
+  },
+  {
+    "objectID": "school_projects.html",
+    "href": "school_projects.html",
+    "title": "School Projects",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nIncome and Racial Shifts in Minnesota\n\n\nAn R/Shiny app that visualizes how MN demographic shifts correlate with income changes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA Case Study on Car‑Lite Urban Design and Mobility Networks in Singapore\n\n\nAn Interplay between private and public transportation use\n\n\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "School Projects"
+    ]
+  },
+  {
+    "objectID": "projects/school_projects/MNdemographics/index.html",
+    "href": "projects/school_projects/MNdemographics/index.html",
+    "title": "Income and Racial Shifts in Minnesota",
+    "section": "",
+    "text": "In collaboration with two classmates, my main research question for this project is “How do shifts in racial and ethnic population demographics correlate with income changes across Minnesota counties over the past decade?”. Through this project, we tried to explore how economic gaps among racial and ethnic groups might affect income levels and access to economic opportunities, and by doing so, highlight any economic challenges faced by diverse communities, and provide insights for policies that promote inclusion and equity.\nKey findings:\n\nThere is a relatively bigger jump in income for Minnesotan counties from the year 2019 to 2020,\nThe degree to which the racial composition of counties with higher per capita income changes is relatively lower than that of the low per capita income counties, and\nOverall, there as been an increase in per capita income since 2012, but the graph shows a drop from 2021 to 2022.\n\nProducts The GitHub repository for this project can be found here. This repository contains the R code used for data cleaning, analysis, and visualization, as well as the Shiny app code that allows users to interactively explore the data. The Shiny app provides a user-friendly interface to visualize the correlations between demographic shifts and income changes across Minnesota counties.\nInteractive Shiny App: https://irisfokamsi.shinyapps.io/welovemaps_shiny/\nThis app was created by Yosephine Manihuruk, Ellie Spanler and Iris Fokam."
+  },
+  {
+    "objectID": "independent_projects.html",
+    "href": "independent_projects.html",
+    "title": "Independent Projects",
+    "section": "",
+    "text": "No matching items",
+    "crumbs": [
+      "Independent Projects"
+    ]
+  },
+  {
+    "objectID": "projects/school_projects/Singapore/index.html",
+    "href": "projects/school_projects/Singapore/index.html",
+    "title": "A Case Study on Car‑Lite Urban Design and Mobility Networks in Singapore",
+    "section": "",
+    "text": "Overview\nThis capstone project analyzes how Singapore has implemented a long‑term car‑lite urban mobility strategy to curb the rapid rise of private vehicle ownership and prevent future congestion in a growing city‑state. Using spatial analysis, transportation data, and urban planning concepts, our team evaluated how Singapore integrates pricing policies, land‑use planning, and public transit investments to create a sustainable, efficient mobility network.\n\n\nKey Questions\n\nHow has Singapore used vehicle pricing policies (e.g., COE, ERP) to manage private car demand?\nHow do housing locations relate to train station accessibility?\nHow has public transit ridership evolved over time?\nHow does Singapore’s land‑use planning support car‑lite mobility?\nWhat lessons can other cities learn from Singapore’s approach?\n\n\n\nMethods and Tools\nWe used R for all analysis and visualization, including:\n\nsf — spatial data processing\nggplot2 — statistical and geospatial visualization\nleaflet — interactive mapping\ntidyverse — data wrangling and exploration\n\n\n\nAnalytical Components\nVehicle Pricing Trends: Examined how COE and ERP pricing evolved since the early 2000s and how these policies influenced private vehicle ownership.\nTransit Accessibility Mapping: Built interactive leaflet maps showing proximity between residential zones and MRT stations.\nRidership Trends: Analyzed changes in public transit ridership volume over time.\nLand‑Use Structure: Investigated how Singapore organizes commercial zones, residential areas, and employment centers to encourage transit use.\nSustainable Mobility Strategy: Evaluated how Singapore’s integrated approach reduces emissions, congestion, and reliance on private vehicles.\n\n\nFindings\n\nSingapore’s pricing policies effectively slowed private vehicle growth and Public transit ridership has steadily increased, reflecting improvements in rail, bus, and active mobility infrastructure.\n\n\n\n\nCOE/vehicle price trends\n\n\n\n\n\nPublic transit ridership and vehicle ownership trends\n\n\n\nLand‑use planning reinforces transit use by clustering jobs and amenities around transit corridors.\nResidential areas are strategically located within short distances of MRT stations, making transit a convenient default.\n\n\n\n\nHDB Housing and distance to the nearest MRT station\n\n\n\nThe city’s approach demonstrates how policy + design + infrastructure can work together to create a sustainable mobility ecosystem.\n\n\n\nImpact\nThis project highlights how cities worldwide can reduce car dependency by combining: strategic pricing, high‑quality public transit, thoughtful land‑use planning, accessible active mobility networks. It demonstrates how data‑driven urban planning can support sustainability, reduce emissions, and improve quality of life — especially in rapidly growing cities.\nIn collaboration with: Winnie Shi and Joshua Segebre"
+  },
+  {
+    "objectID": "projects/school_projects/MNdemographics/index.html#a-case-study-on-carlite-urban-design-and-mobility-networks-in-singapore",
+    "href": "projects/school_projects/MNdemographics/index.html#a-case-study-on-carlite-urban-design-and-mobility-networks-in-singapore",
+    "title": "Income and Racial Shifts in Minnesota",
+    "section": "",
+    "text": "Singapore’s car‑lite strategy integrates pricing policies, land‑use planning, and public transit investments to manage private vehicle demand and support sustainable mobility.\n\n\n\n\nR, sf, ggplot2, leaflet\nSpatial analysis, interactive mapping, trend analysis\n\n\n\n\n\nVehicle pricing trends (COE, ERP)\nMRT accessibility mapping\nPublic transit ridership trends\nLand‑use clustering around transit corridors\n\n\n\n\nSingapore’s model demonstrates how cities can reduce car dependency, lower emissions, and improve mobility through integrated planning."
   }
 ]
