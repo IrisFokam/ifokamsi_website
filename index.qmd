@@ -15,7 +15,7 @@ about:
 ---
 
 ::: {#intro-heading}
-Developed a deep interest in application of Data Science in Transportation, through coursework and internships. [Resume.](https://drive.google.com/file/d/1FcsjyoJJODjESaGeyFhS9a5816eJ5y4o/view?usp=sharing)
+Developed a deep interest in application of Data Science in Transportation, through coursework and internships. [Resume.](https://drive.google.com/drive/u/1/search?q=Resume)
 
 ## Experience
 
