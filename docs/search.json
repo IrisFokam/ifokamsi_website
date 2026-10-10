@@ -28,28 +28,28 @@
     "href": "index.html",
     "title": "Iris Fokam Signe",
     "section": "",
-    "text": "Developed a deep interest in application of Data Science in Transportation, through coursework and internships. Resume.\n\n\nSurvey Intern  2024-2025 | Metropolitan Council Metro Transit\n\n\n\nBA in Data Science with Minor in Economics 2026 | Macalester College\n\n\n\nEmail: irisfokam2@gmail.com"
+    "text": "Data analyst and data scientist\nData Science & Economics @ Macalester College\nResume."
   },
   {
     "objectID": "index.html#experience",
     "href": "index.html#experience",
     "title": "Iris Fokam Signe",
-    "section": "",
-    "text": "Survey Intern  2024-2025 | Metropolitan Council Metro Transit"
+    "section": "Experience",
+    "text": "Experience\nData Operations Intern\n2026–present | The Bernard Group\nInstitutional Research Assistant\n2026 | Macalester College\nSurvey Intern\n2024–2025 | Metropolitan Council, Metro Transit\nAfrican Music Ensemble Co-Manager\n2023–2026 | Macalester College\nLibrary Resource Access Aide\n2022–2026 | Macalester College"
   },
   {
     "objectID": "index.html#education",
     "href": "index.html#education",
     "title": "Iris Fokam Signe",
-    "section": "",
-    "text": "BA in Data Science with Minor in Economics 2026 | Macalester College"
+    "section": "Education",
+    "text": "Education\nBA in Data Science with Minor in Economics 2026 | Macalester College"
   },
   {
     "objectID": "index.html#contact",
     "href": "index.html#contact",
     "title": "Iris Fokam Signe",
-    "section": "",
-    "text": "Email: irisfokam2@gmail.com"
+    "section": "Contact",
+    "text": "Contact\nEmail: irisfokam2@gmail.com"
   },
   {
     "objectID": "projects/Singapore/index.html",
@@ -98,5 +98,33 @@
     "title": "Income and Racial Shifts in Minnesota",
     "section": "",
     "text": "Singapore’s car‑lite strategy integrates pricing policies, land‑use planning, and public transit investments to manage private vehicle demand and support sustainable mobility.\n\n\n\n\nR, sf, ggplot2, leaflet\nSpatial analysis, interactive mapping, trend analysis\n\n\n\n\n\nVehicle pricing trends (COE, ERP)\nMRT accessibility mapping\nPublic transit ridership trends\nLand‑use clustering around transit corridors\n\n\n\n\nSingapore’s model demonstrates how cities can reduce car dependency, lower emissions, and improve mobility through integrated planning."
+  },
+  {
+    "objectID": "index.html#personal",
+    "href": "index.html#personal",
+    "title": "Iris Fokam Signe",
+    "section": "Personal",
+    "text": "Personal\nPrior to attending College, I knew little about the different ways to properly leverage data, especially to be of service to people. Through coursework and internships I have developed a strong interest in applying data science to transportation and public services. At Metro Transit, I helped plan survey projects and interacted with more than 3,000 community members to collect valuable information. I then turned that data into visual stories in Excel, RStudio, and Power BI to support internal decisions.This experience inspired me to grow my knowledge in data interpretation and extensive analytics, through external courses and additional internships.\nToday I work on data operations at The Bernard Group, where I automate data preparation with Power Query, run quality checks on large datasets, and work with cross-functional teams in Agile Scrum.\nMy coursework at Macalester includes Machine Learning, Object Oriented programming, Correlated Data, Statistical Theory, Computational Linear Algebra, and Intermediate Data Science."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Iris Fokam Signe",
+    "section": "Skills",
+    "text": "Skills\nTechnical: R/RStudio, SQL, Power BI, Power Query, Excel (Pivot Tables, macros), STATA, Jira, ServiceNow, Qualtrics, database systems, data validation and quality management\nLanguages: French (native), English (native), Pidgin (West-African Creole), Spanish (conversational)"
+  },
+  {
+    "objectID": "index.html#leadership-volunteering",
+    "href": "index.html#leadership-volunteering",
+    "title": "Iris Fokam Signe",
+    "section": "Leadership & Volunteering",
+    "text": "Leadership & Volunteering\n\nDavis Projects for Peace: led a peace project in my home country, managing a $10,000 budget and organizing a youth original-song competition\nMac Mentor: helped high school seniors with college essays and applications\nOrphanage Caregiver: taught mathematics, sewing, and cooking three days a week\nChurch Choir Secretary: kept minutes, the budget, and organizational records"
+  },
+  {
+    "objectID": "index.html#get-in-touch",
+    "href": "index.html#get-in-touch",
+    "title": "Iris Fokam Signe",
+    "section": "Get in Touch",
+    "text": "Get in Touch\nEmail: irisfokam2@gmail.com"
   }
 ]
