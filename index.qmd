@@ -14,40 +14,39 @@ about:
       href: mailto:irisfokam2@gmail.com
 toc: true
 toc-title: "On this page"
-
 ---
 
-Data analyst and data scientist  
-Data Science & Economics @ [Macalester College](https://www.macalester.edu/)
+Data analyst and data scientist\
+Data Science & Economics \@ [Macalester College](https://www.macalester.edu/)
 
 [Resume.](https://drive.google.com/file/d/1Cy0gv0tPIpDA738HRvFx0nKjdiNp0vn0/view?usp=sharing)
 
 ## Experience
 
-**Data Operations Intern**  
-2026–present | The Bernard Group
+**Data Operations Intern**\
+2026–present \| The Bernard Group
 
-**Institutional Research Assistant**  
-2026 | Macalester College
+**Institutional Research Assistant**\
+2026 \| Macalester College
 
-**Survey Intern**  
-2024–2025 | Metropolitan Council, Metro Transit
+**Survey Intern**\
+2024–2025 \| Metropolitan Council, Metro Transit
 
-**African Music Ensemble Co-Manager**  
-2023–2026 | Macalester College
+**African Music Ensemble Co-Manager**\
+2023–2026 \| Macalester College
 
-**Library Resource Access Aide**  
-2022–2026 | Macalester College
-
+**Library Resource Access Aide**\
+2022–2026 \| Macalester College
 
 ## Education
 
 BA in Data Science with Minor in Economics<br> 2026 \| Macalester College
 
 ## Personal
+
 Prior to attending College, I knew little about the different ways to properly leverage data, especially to be of service to people. Through coursework and internships I have developed a strong interest in applying data science to **transportation** and public services. At Metro Transit, I helped plan survey projects and interacted with more than 3,000 community members to collect valuable information. I then turned that data into visual stories in Excel, RStudio, and Power BI to support internal decisions.This experience inspired me to grow my knowledge in data interpretation and extensive analytics, through external courses and additional internships.
 
-Today I work on data operations at The Bernard Group, where I automate data preparation with Power Query, run quality checks on large datasets, and work with cross-functional teams in Agile Scrum. 
+Today I work on data operations at The Bernard Group, where I automate data preparation with Power Query, run quality checks on large datasets, and work with cross-functional teams in Agile Scrum.
 
 My coursework at Macalester includes Machine Learning, Object Oriented programming, Correlated Data, Statistical Theory, Computational Linear Algebra, and Intermediate Data Science.
 
@@ -57,7 +56,7 @@ My coursework at Macalester includes Machine Learning, Object Oriented programmi
 
 **Languages:** French (native), English (native), Pidgin (West-African Creole), Spanish (conversational)
 
-**Interests:** [African Music Ensemble](https://www.macalester.edu/music/ensembles/africanmusicensemble/), Macalester Sirens acapella, Salsa and Bachata Latino dance. 
+**Interests:** [African Music Ensemble](https://www.macalester.edu/music/ensembles/africanmusicensemble/), Macalester Sirens acapella, Salsa and Bachata Latino dance.
 
 ## Leadership & Volunteering
 
@@ -69,4 +68,3 @@ My coursework at Macalester includes Machine Learning, Object Oriented programmi
 ## Get in Touch
 
 Email: irisfokam2\@gmail.com
-

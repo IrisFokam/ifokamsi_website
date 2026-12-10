@@ -161,5 +161,68 @@
     "title": "My Summer as a Data Operations Intern at The Bernard Group",
     "section": "What I’m taking away",
     "text": "What I’m taking away\n\n[Something you learned about working on a team.]\n[Something you learned about automation or data quality.]\n[A skill you want to keep building.]\n\n[Closing line about what you hope to do next.]"
+  },
+  {
+    "objectID": "blogpost/posts/african-music-ensemble/index.html",
+    "href": "blogpost/posts/african-music-ensemble/index.html",
+    "title": "Three Years with the African Music Ensemble",
+    "section": "",
+    "text": "From September 2023 to May 2026, I was part of the African Music Ensemble at Macalester College, and for that time I served as its co-manager. [One or two sentences on how you first joined and what the ensemble is.]"
+  },
+  {
+    "objectID": "blogpost/posts/african-music-ensemble/index.html#what-the-work-looked-like",
+    "href": "blogpost/posts/african-music-ensemble/index.html#what-the-work-looked-like",
+    "title": "Three Years with the African Music Ensemble",
+    "section": "What the work looked like",
+    "text": "What the work looked like\nBehind every performance is a lot of coordination. As co-manager, I:\n\nkept attendance and participation records for 30+ students, and made sure grading documentation was accurate,\nmanaged inventory records and administrative processes,\ncoordinated scheduling and logistics for rehearsals and performances.\n\n[Share a moment you remember from a rehearsal or a concert, such as a piece you loved or a challenge the group got through together.]"
+  },
+  {
+    "objectID": "blogpost/posts/african-music-ensemble/index.html#why-it-mattered-to-me",
+    "href": "blogpost/posts/african-music-ensemble/index.html#why-it-mattered-to-me",
+    "title": "Three Years with the African Music Ensemble",
+    "section": "Why it mattered to me",
+    "text": "Why it mattered to me\n[This is the heart of the post. Some questions to answer: What does this music mean to you? How did the ensemble connect to home? What did you learn from leading a group of your peers?]\nI also noticed how much of this role was data work in disguise: records, schedules, and logistics that had to be accurate for a group of 30+ people to run smoothly. [Optional: connect that to your data career.]"
+  },
+  {
+    "objectID": "blogpost/posts/african-music-ensemble/index.html#thank-you",
+    "href": "blogpost/posts/african-music-ensemble/index.html#thank-you",
+    "title": "Three Years with the African Music Ensemble",
+    "section": "Thank you",
+    "text": "Thank you\n[Thank the director, co-managers, and fellow members, and say what you’ll carry with you.]\nI wore the ensemble’s kente stole at my graduation (see my graduation post)."
+  },
+  {
+    "objectID": "blogpost/posts/graduation-2026/index.html",
+    "href": "blogpost/posts/graduation-2026/index.html",
+    "title": "From My First Day to Graduation Day",
+    "section": "",
+    "text": "In May 2026 I graduated from Macalester College with a B.A. in Data Science and a minor in Economics. [One sentence on how it felt: the day, the people, the weather.]"
+  },
+  {
+    "objectID": "blogpost/posts/graduation-2026/index.html#where-it-started",
+    "href": "blogpost/posts/graduation-2026/index.html#where-it-started",
+    "title": "From My First Day to Graduation Day",
+    "section": "Where it started",
+    "text": "Where it started\n\n\n\n\n\n\nMy first day of college: a photo frame, a lot of grass, and no idea what was coming.\n\n\n\n\n\nI took this photo on my first day of college. Before Macalester, I knew little about the ways data can be used well, especially in service of people. [Add one or two sentences about what you expected from college and where you were coming from.]"
+  },
+  {
+    "objectID": "blogpost/posts/graduation-2026/index.html#what-happened-in-between",
+    "href": "blogpost/posts/graduation-2026/index.html#what-happened-in-between",
+    "title": "From My First Day to Graduation Day",
+    "section": "What happened in between",
+    "text": "What happened in between\nA few things I’m proud of from these years:\n\nCoursework that changed how I think. Machine Learning, Correlated Data, Statistical Theory, and Intermediate Data Science pushed me from “using data” to understanding why methods work. [Pick one class and say why it stuck with you.]\nWork that put data in front of real people. As a Survey Intern at Metro Transit, I helped plan survey projects and collected responses from more than 3,000 community members. Turning that raw data into visual stories in Excel and RStudio is what made me want to work on transportation and public services.\nFour years of work on campus. I worked at the library as a Library Resource Access Aide, helping more than 1,000 students and faculty, and I co-managed the African Music Ensemble (more on that in its own post).\nResearch support. In my last semester I worked as an Institutional Research Assistant, studying how to improve survey participation."
+  },
+  {
+    "objectID": "blogpost/posts/graduation-2026/index.html#graduation-day",
+    "href": "blogpost/posts/graduation-2026/index.html#graduation-day",
+    "title": "From My First Day to Graduation Day",
+    "section": "Graduation day",
+    "text": "Graduation day\n\n\n\n\n\n\nGraduation day, May 2026.\n\n\n\n\n\nI wore a kente stole from the African Music Ensemble, because that group was a big part of my time at Macalester. [Say what the stole means to you, and who was there with you.]"
+  },
+  {
+    "objectID": "blogpost/posts/graduation-2026/index.html#whats-next",
+    "href": "blogpost/posts/graduation-2026/index.html#whats-next",
+    "title": "From My First Day to Graduation Day",
+    "section": "What’s next",
+    "text": "What’s next\nI’m now a Data Operations Intern at The Bernard Group, working on automation and data quality, and I’m looking for data roles where I can keep building on that. [Optional: one line on what you hope to do next.]\n[Closing line: a thank-you to professors, mentors, friends, or family.]"
   }
 ]
