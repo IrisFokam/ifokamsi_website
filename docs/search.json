@@ -1,27 +1,20 @@
 [
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "school_projects.html",
+    "href": "school_projects.html",
+    "title": "School Projects",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nIncome and Racial Shifts in Minnesota\n\n\nAn R/Shiny app that visualizes how MN demographic shifts correlate with income changes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDitch the car for the bus\n\n\nAn Interplay between private and public transportation in Singapore\n\n\n\n\n\n\n\n\n\n\nNo matching items",
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nLongitudinal Study of the Impacts of St. Paul’s Green Line on the Surrounding Population\n\n\n\nR\n\nLongitudinal Data\n\nTransit\n\nCensus Data\n\n\n\nA GEE model of how the Green Line light rail relates to income, race, and residential mobility in Ramsey County.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIncome and Racial Shifts in Minnesota\n\n\nAn R/Shiny app that visualizes how MN demographic shifts correlate with income changes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA Case Study on Car‑Lite Urban Design and Mobility Networks in Singapore\n\n\nAn Interplay between private and public transportation use\n\n\n\n\n\n\n\n\n\n\nNo matching items",
     "crumbs": [
-      "Projects"
+      "School Projects"
     ]
   },
   {
-    "objectID": "projects/MNdemographics/index.html",
-    "href": "projects/MNdemographics/index.html",
+    "objectID": "projects/school_projects/MNdemographics/index.html",
+    "href": "projects/school_projects/MNdemographics/index.html",
     "title": "Income and Racial Shifts in Minnesota",
     "section": "",
-    "text": "In collaboration with two classmates, my main research question for this project is “How do shifts in racial and ethnic population demographics correlate with income changes across Minnesota counties over the past decade?”. Through this project, we tried to explore how economic gaps among racial and ethnic groups might affect income levels and access to economic opportunities, and by doing so, highlight any economic challenges faced by diverse communities, and provide insights for policies that promote inclusion and equity.\nAmong our key findings were: - There is a relatively bigger jump in income for Minnesotan counties from the year 2019 to 2020, - The degree to which the racial composition of counties with higher per capita income changes is relatively lower than that of the low per capita income counties, and - Overall, there as been an increase in per capita income since 2012, but the graph shows a drop from 2021 to 2022.\nProducts The GitHub repository for this project can be found here. This repository contains the R code used for data cleaning, analysis, and visualization, as well as the Shiny app code that allows users to interactively explore the data. The Shiny app provides a user-friendly interface to visualize the correlations between demographic shifts and income changes across Minnesota counties.\nIterative Shiny App: https://irisfokamsi.shinyapps.io/welovemaps_shiny/\nAcknowledgments This app was created by Yosephine Manihuruk, Ellie Spanler and Iris Fokam."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "In collaboration with two classmates, my main research question for this project is “How do shifts in racial and ethnic population demographics correlate with income changes across Minnesota counties over the past decade?”. Through this project, we tried to explore how economic gaps among racial and ethnic groups might affect income levels and access to economic opportunities, and by doing so, highlight any economic challenges faced by diverse communities, and provide insights for policies that promote inclusion and equity.\nKey findings:\n\nThere is a relatively bigger jump in income for Minnesotan counties from the year 2019 to 2020,\nThe degree to which the racial composition of counties with higher per capita income changes is relatively lower than that of the low per capita income counties, and\nOverall, there as been an increase in per capita income since 2012, but the graph shows a drop from 2021 to 2022.\n\nProducts The GitHub repository for this project can be found here. This repository contains the R code used for data cleaning, analysis, and visualization, as well as the Shiny app code that allows users to interactively explore the data. The Shiny app provides a user-friendly interface to visualize the correlations between demographic shifts and income changes across Minnesota counties.\nInteractive Shiny App: https://irisfokamsi.shinyapps.io/welovemaps_shiny/\nThis app was created by Yosephine Manihuruk, Ellie Spanler and Iris Fokam."
   },
   {
     "objectID": "index.html",
@@ -43,61 +36,6 @@
     "title": "Iris Fokam Signe",
     "section": "Education",
     "text": "Education\nBA in Data Science with Minor in Economics 2026 | Macalester College"
-  },
-  {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "Iris Fokam Signe",
-    "section": "Contact",
-    "text": "Contact\nEmail: irisfokam2@gmail.com"
-  },
-  {
-    "objectID": "projects/Singapore/index.html",
-    "href": "projects/Singapore/index.html",
-    "title": "Ditch the car for the bus",
-    "section": "",
-    "text": "We are analyzing transit-related data regarding Singapore and its mobility networks. Specifically, we are looking into how they implement transit oriented design and policies to discourage the use of private vehicles and promote reliance on public transit."
-  },
-  {
-    "objectID": "school_projects.html",
-    "href": "school_projects.html",
-    "title": "School Projects",
-    "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nIncome and Racial Shifts in Minnesota\n\n\nAn R/Shiny app that visualizes how MN demographic shifts correlate with income changes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA Case Study on Car‑Lite Urban Design and Mobility Networks in Singapore\n\n\nAn Interplay between private and public transportation use\n\n\n\n\n\n\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "School Projects"
-    ]
-  },
-  {
-    "objectID": "projects/school_projects/MNdemographics/index.html",
-    "href": "projects/school_projects/MNdemographics/index.html",
-    "title": "Income and Racial Shifts in Minnesota",
-    "section": "",
-    "text": "In collaboration with two classmates, my main research question for this project is “How do shifts in racial and ethnic population demographics correlate with income changes across Minnesota counties over the past decade?”. Through this project, we tried to explore how economic gaps among racial and ethnic groups might affect income levels and access to economic opportunities, and by doing so, highlight any economic challenges faced by diverse communities, and provide insights for policies that promote inclusion and equity.\nKey findings:\n\nThere is a relatively bigger jump in income for Minnesotan counties from the year 2019 to 2020,\nThe degree to which the racial composition of counties with higher per capita income changes is relatively lower than that of the low per capita income counties, and\nOverall, there as been an increase in per capita income since 2012, but the graph shows a drop from 2021 to 2022.\n\nProducts The GitHub repository for this project can be found here. This repository contains the R code used for data cleaning, analysis, and visualization, as well as the Shiny app code that allows users to interactively explore the data. The Shiny app provides a user-friendly interface to visualize the correlations between demographic shifts and income changes across Minnesota counties.\nInteractive Shiny App: https://irisfokamsi.shinyapps.io/welovemaps_shiny/\nThis app was created by Yosephine Manihuruk, Ellie Spanler and Iris Fokam."
-  },
-  {
-    "objectID": "independent_projects.html",
-    "href": "independent_projects.html",
-    "title": "Independent Projects",
-    "section": "",
-    "text": "No matching items",
-    "crumbs": [
-      "Independent Projects"
-    ]
-  },
-  {
-    "objectID": "projects/school_projects/Singapore/index.html",
-    "href": "projects/school_projects/Singapore/index.html",
-    "title": "A Case Study on Car‑Lite Urban Design and Mobility Networks in Singapore",
-    "section": "",
-    "text": "Overview\nThis capstone project analyzes how Singapore has implemented a long‑term car‑lite urban mobility strategy to curb the rapid rise of private vehicle ownership and prevent future congestion in a growing city‑state. Using spatial analysis, transportation data, and urban planning concepts, our team evaluated how Singapore integrates pricing policies, land‑use planning, and public transit investments to create a sustainable, efficient mobility network.\n\n\nKey Questions\n\nHow has Singapore used vehicle pricing policies (e.g., COE, ERP) to manage private car demand?\nHow do housing locations relate to train station accessibility?\nHow has public transit ridership evolved over time?\nHow does Singapore’s land‑use planning support car‑lite mobility?\nWhat lessons can other cities learn from Singapore’s approach?\n\n\n\nMethods and Tools\nWe used R for all analysis and visualization, including:\n\nsf — spatial data processing\nggplot2 — statistical and geospatial visualization\nleaflet — interactive mapping\ntidyverse — data wrangling and exploration\n\n\n\nAnalytical Components\nVehicle Pricing Trends: Examined how COE and ERP pricing evolved since the early 2000s and how these policies influenced private vehicle ownership.\nTransit Accessibility Mapping: Built interactive leaflet maps showing proximity between residential zones and MRT stations.\nRidership Trends: Analyzed changes in public transit ridership volume over time.\nLand‑Use Structure: Investigated how Singapore organizes commercial zones, residential areas, and employment centers to encourage transit use.\nSustainable Mobility Strategy: Evaluated how Singapore’s integrated approach reduces emissions, congestion, and reliance on private vehicles.\n\n\nFindings\n\nSingapore’s pricing policies effectively slowed private vehicle growth and Public transit ridership has steadily increased, reflecting improvements in rail, bus, and active mobility infrastructure.\n\n\n\n\nCOE/vehicle price trends\n\n\n\n\n\nPublic transit ridership and vehicle ownership trends\n\n\n\nLand‑use planning reinforces transit use by clustering jobs and amenities around transit corridors.\nResidential areas are strategically located within short distances of MRT stations, making transit a convenient default.\n\n\n\n\nHDB Housing and distance to the nearest MRT station\n\n\n\nThe city’s approach demonstrates how policy + design + infrastructure can work together to create a sustainable mobility ecosystem.\n\n\n\nImpact\nThis project highlights how cities worldwide can reduce car dependency by combining: strategic pricing, high‑quality public transit, thoughtful land‑use planning, accessible active mobility networks. It demonstrates how data‑driven urban planning can support sustainability, reduce emissions, and improve quality of life — especially in rapidly growing cities.\nIn collaboration with: Winnie Shi and Joshua Segebre"
-  },
-  {
-    "objectID": "projects/school_projects/MNdemographics/index.html#a-case-study-on-carlite-urban-design-and-mobility-networks-in-singapore",
-    "href": "projects/school_projects/MNdemographics/index.html#a-case-study-on-carlite-urban-design-and-mobility-networks-in-singapore",
-    "title": "Income and Racial Shifts in Minnesota",
-    "section": "",
-    "text": "Singapore’s car‑lite strategy integrates pricing policies, land‑use planning, and public transit investments to manage private vehicle demand and support sustainable mobility.\n\n\n\n\nR, sf, ggplot2, leaflet\nSpatial analysis, interactive mapping, trend analysis\n\n\n\n\n\nVehicle pricing trends (COE, ERP)\nMRT accessibility mapping\nPublic transit ridership trends\nLand‑use clustering around transit corridors\n\n\n\n\nSingapore’s model demonstrates how cities can reduce car dependency, lower emissions, and improve mobility through integrated planning."
   },
   {
     "objectID": "index.html#personal",
@@ -126,6 +64,76 @@
     "title": "Iris Fokam Signe",
     "section": "Get in Touch",
     "text": "Get in Touch\nEmail: irisfokam2@gmail.com"
+  },
+  {
+    "objectID": "blogpost/posts/graduation-2026/index.html",
+    "href": "blogpost/posts/graduation-2026/index.html",
+    "title": "From My First Day to Graduation Day",
+    "section": "",
+    "text": "In May 2026 I graduated from Macalester College with a B.A. in Data Science and a minor in Economics. [One sentence on how it felt: the day, the people, the weather.]"
+  },
+  {
+    "objectID": "blogpost/posts/graduation-2026/index.html#where-it-started",
+    "href": "blogpost/posts/graduation-2026/index.html#where-it-started",
+    "title": "From My First Day to Graduation Day",
+    "section": "Where it started",
+    "text": "Where it started\n\n\n\n\n\n\nMy first day of college: a photo frame, a lot of grass, and no idea what was coming.\n\n\n\n\n\nI took this photo on my first day of college. Before Macalester, I knew little about the ways data can be used well, especially in service of people. [Add one or two sentences about what you expected from college and where you were coming from.]"
+  },
+  {
+    "objectID": "blogpost/posts/graduation-2026/index.html#what-happened-in-between",
+    "href": "blogpost/posts/graduation-2026/index.html#what-happened-in-between",
+    "title": "From My First Day to Graduation Day",
+    "section": "What happened in between",
+    "text": "What happened in between\nA few things I’m proud of from these years:\n\nCoursework that changed how I think. Machine Learning, Correlated Data, Statistical Theory, and Intermediate Data Science pushed me from “using data” to understanding why methods work. [Pick one class and say why it stuck with you.]\nWork that put data in front of real people. As a Survey Intern at Metro Transit, I helped plan survey projects and collected responses from more than 3,000 community members. Turning that raw data into visual stories in Excel and RStudio is what made me want to work on transportation and public services.\nFour years of work on campus. I worked at the library as a Library Resource Access Aide, helping more than 1,000 students and faculty, and I co-managed the African Music Ensemble (more on that in its own post).\nResearch support. In my last semester I worked as an Institutional Research Assistant, studying how to improve survey participation."
+  },
+  {
+    "objectID": "blogpost/posts/graduation-2026/index.html#graduation-day",
+    "href": "blogpost/posts/graduation-2026/index.html#graduation-day",
+    "title": "From My First Day to Graduation Day",
+    "section": "Graduation day",
+    "text": "Graduation day\n\n\n\n\n\n\nGraduation day, May 2026.\n\n\n\n\n\nI wore a kente stole from the African Music Ensemble, because that group was a big part of my time at Macalester. [Say what the stole means to you, and who was there with you.]"
+  },
+  {
+    "objectID": "blogpost/posts/graduation-2026/index.html#whats-next",
+    "href": "blogpost/posts/graduation-2026/index.html#whats-next",
+    "title": "From My First Day to Graduation Day",
+    "section": "What’s next",
+    "text": "What’s next\nI’m now a Data Operations Intern at The Bernard Group, working on automation and data quality, and I’m looking for data roles where I can keep building on that. [Optional: one line on what you hope to do next.]\n[Closing line: a thank-you to professors, mentors, friends, or family.]"
+  },
+  {
+    "objectID": "blogpost/posts/african-music-ensemble/index.html",
+    "href": "blogpost/posts/african-music-ensemble/index.html",
+    "title": "Three Years with the African Music Ensemble",
+    "section": "",
+    "text": "From September 2023 to May 2026, I was part of the African Music Ensemble at Macalester College, and for that time I served as its co-manager. [One or two sentences on how you first joined and what the ensemble is.]"
+  },
+  {
+    "objectID": "blogpost/posts/african-music-ensemble/index.html#what-the-work-looked-like",
+    "href": "blogpost/posts/african-music-ensemble/index.html#what-the-work-looked-like",
+    "title": "Three Years with the African Music Ensemble",
+    "section": "What the work looked like",
+    "text": "What the work looked like\nBehind every performance is a lot of coordination. As co-manager, I:\n\nkept attendance and participation records for 30+ students, and made sure grading documentation was accurate,\nmanaged inventory records and administrative processes,\ncoordinated scheduling and logistics for rehearsals and performances.\n\n[Share a moment you remember from a rehearsal or a concert, such as a piece you loved or a challenge the group got through together.]"
+  },
+  {
+    "objectID": "blogpost/posts/african-music-ensemble/index.html#why-it-mattered-to-me",
+    "href": "blogpost/posts/african-music-ensemble/index.html#why-it-mattered-to-me",
+    "title": "Three Years with the African Music Ensemble",
+    "section": "Why it mattered to me",
+    "text": "Why it mattered to me\n[This is the heart of the post. Some questions to answer: What does this music mean to you? How did the ensemble connect to home? What did you learn from leading a group of your peers?]\nI also noticed how much of this role was data work in disguise: records, schedules, and logistics that had to be accurate for a group of 30+ people to run smoothly. [Optional: connect that to your data career.]"
+  },
+  {
+    "objectID": "blogpost/posts/african-music-ensemble/index.html#thank-you",
+    "href": "blogpost/posts/african-music-ensemble/index.html#thank-you",
+    "title": "Three Years with the African Music Ensemble",
+    "section": "Thank you",
+    "text": "Thank you\n[Thank the director, co-managers, and fellow members, and say what you’ll carry with you.]\nI wore the ensemble’s kente stole at my graduation (see my graduation post)."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
   },
   {
     "objectID": "blogpost/blogposts.html",
@@ -163,66 +171,27 @@
     "text": "What I’m taking away\n\n[Something you learned about working on a team.]\n[Something you learned about automation or data quality.]\n[A skill you want to keep building.]\n\n[Closing line about what you hope to do next.]"
   },
   {
-    "objectID": "blogpost/posts/african-music-ensemble/index.html",
-    "href": "blogpost/posts/african-music-ensemble/index.html",
-    "title": "Three Years with the African Music Ensemble",
+    "objectID": "independent_projects.html",
+    "href": "independent_projects.html",
+    "title": "Independent Projects",
     "section": "",
-    "text": "From September 2023 to May 2026, I was part of the African Music Ensemble at Macalester College, and for that time I served as its co-manager. [One or two sentences on how you first joined and what the ensemble is.]"
+    "text": "No matching items",
+    "crumbs": [
+      "Independent Projects"
+    ]
   },
   {
-    "objectID": "blogpost/posts/african-music-ensemble/index.html#what-the-work-looked-like",
-    "href": "blogpost/posts/african-music-ensemble/index.html#what-the-work-looked-like",
-    "title": "Three Years with the African Music Ensemble",
-    "section": "What the work looked like",
-    "text": "What the work looked like\nBehind every performance is a lot of coordination. As co-manager, I:\n\nkept attendance and participation records for 30+ students, and made sure grading documentation was accurate,\nmanaged inventory records and administrative processes,\ncoordinated scheduling and logistics for rehearsals and performances.\n\n[Share a moment you remember from a rehearsal or a concert, such as a piece you loved or a challenge the group got through together.]"
-  },
-  {
-    "objectID": "blogpost/posts/african-music-ensemble/index.html#why-it-mattered-to-me",
-    "href": "blogpost/posts/african-music-ensemble/index.html#why-it-mattered-to-me",
-    "title": "Three Years with the African Music Ensemble",
-    "section": "Why it mattered to me",
-    "text": "Why it mattered to me\n[This is the heart of the post. Some questions to answer: What does this music mean to you? How did the ensemble connect to home? What did you learn from leading a group of your peers?]\nI also noticed how much of this role was data work in disguise: records, schedules, and logistics that had to be accurate for a group of 30+ people to run smoothly. [Optional: connect that to your data career.]"
-  },
-  {
-    "objectID": "blogpost/posts/african-music-ensemble/index.html#thank-you",
-    "href": "blogpost/posts/african-music-ensemble/index.html#thank-you",
-    "title": "Three Years with the African Music Ensemble",
-    "section": "Thank you",
-    "text": "Thank you\n[Thank the director, co-managers, and fellow members, and say what you’ll carry with you.]\nI wore the ensemble’s kente stole at my graduation (see my graduation post)."
-  },
-  {
-    "objectID": "blogpost/posts/graduation-2026/index.html",
-    "href": "blogpost/posts/graduation-2026/index.html",
-    "title": "From My First Day to Graduation Day",
+    "objectID": "projects/school_projects/GreenLine/index.html",
+    "href": "projects/school_projects/GreenLine/index.html",
+    "title": "Longitudinal Study of the Impacts of St. Paul’s Green Line on the Surrounding Population",
     "section": "",
-    "text": "In May 2026 I graduated from Macalester College with a B.A. in Data Science and a minor in Economics. [One sentence on how it felt: the day, the people, the weather.]"
+    "text": "Overview\nWhen the Green Line opened in 2014, it connected downtown Minneapolis and Saint Paul along a 9.8-mile central corridor. Transit investment like this can bring jobs and new development, but it can also push up rents and displace the people who already live nearby. For STAT 452 (Correlated Data) at Macalester College, Julia Ross and I studied whether the Green Line changed how income, race, and residential mobility relate to each other in Ramsey County, in ways consistent with gentrification.\nResearch question: Did the construction of the Green Line change the relationship between income, race, and mobility in ways that disproportionately affected the Black community in those areas?\nWe focused on Ramsey County because we know the area well. In the map below, the dark shaded census tracts are the ones closest to the Green Line, and the white tracts are the rest of the county.\n\n\n\nRamsey County census tracts, with the tracts closest to the Green Line shaded.\n\n\n\n\nData and Methods\n\nData: American Community Survey 5-year estimates for 2010, 2014, and 2019 (before, during, and after construction), pulled with the tidycensus R package at the census-tract level. Station locations came from the Metropolitan Council, and we used them to flag the tracts closest to the line.\nOutcome: the proportion of residents who reported living in the same house as the year before (our measure of mobility).\nPredictors: year, proximity to the Green Line, racial composition, median household income, labor force participation, and public transit use. Counts were converted to proportions.\nModel: a Generalized Estimating Equation (GEE) with an AR(1) correlation structure. We chose GEE over a mixed-effects model because it makes fewer assumptions and gives a more relevant interpretation for our question, and AR(1) because it had smaller robust standard errors and its model and robust standard errors were closer together.\nTools: R and tidycensus.\n\n\n\nExploratory Look\nBefore modeling, we compared mobility across tracts grouped by the share of Black residents. In the raw data, tracts with a larger share of Black residents tend to have a lower share of residents staying in the same house, and the group of tracts with more than 60% Black residents is very small (a single flat line in 2014 and 2019). The model then adjusts for the other variables, which is why its results can look different from this plot.\n\n\n\nShare of residents in the same house as the year before, by the Black share of the tract, in 2010, 2014, and 2019.\n\n\n\n\nKey Findings\nSeven relationships were statistically significant at the 0.05 level. The main ones:\n\nTime and the Green Line: Compared to 2010, tracts had on average about 2% fewer residents living in the same house as the year before in both 2014 and 2019. Once proximity is considered, the direction flips for 2014: tracts close to the Green Line had about 4.3% more people staying put than tracts farther away.\nRace: Tracts that were more than 60% Black had on average 14% more people living in the same house as the year before than tracts that were 5% Black or less. The link between income and staying put was significantly weaker in those tracts.\nIncome and labor force: Both were significantly associated with mobility, although the income effect per dollar was very small.\n\nOverall, our model provides evidence consistent with gentrification dynamics. Because the Green Line is now being extended south, we hope more support is put in place for the families who will be affected. The main limitation is that the data aggregate three 5-year periods instead of individual years, so we can see patterns over time but not exactly when people moved. Many of our coefficient estimates were also small. We also avoid linking correlation with causation.\nAs a check on the model, the residuals fall fairly evenly above and below zero, apart from slight overprediction at high fitted values.\n\n\n\nResiduals versus predicted mobility for the final model.\n\n\n\n\nProducts\n\nRead the full report (PDF)\nView the presentation slides (PDF)\n\n\n\nCredits\nThis project was completed with Julia Ross (jr1591) and Iris Fokam. Thank you to Brianna Heggeseth for teaching the course and helping us choose a topic and refine our variables and model. The presentation template was created by Slidesgo, with icons by Flaticon and infographics and images by Freepik."
   },
   {
-    "objectID": "blogpost/posts/graduation-2026/index.html#where-it-started",
-    "href": "blogpost/posts/graduation-2026/index.html#where-it-started",
-    "title": "From My First Day to Graduation Day",
-    "section": "Where it started",
-    "text": "Where it started\n\n\n\n\n\n\nMy first day of college: a photo frame, a lot of grass, and no idea what was coming.\n\n\n\n\n\nI took this photo on my first day of college. Before Macalester, I knew little about the ways data can be used well, especially in service of people. [Add one or two sentences about what you expected from college and where you were coming from.]"
-  },
-  {
-    "objectID": "blogpost/posts/graduation-2026/index.html#what-happened-in-between",
-    "href": "blogpost/posts/graduation-2026/index.html#what-happened-in-between",
-    "title": "From My First Day to Graduation Day",
-    "section": "What happened in between",
-    "text": "What happened in between\nA few things I’m proud of from these years:\n\nCoursework that changed how I think. Machine Learning, Correlated Data, Statistical Theory, and Intermediate Data Science pushed me from “using data” to understanding why methods work. [Pick one class and say why it stuck with you.]\nWork that put data in front of real people. As a Survey Intern at Metro Transit, I helped plan survey projects and collected responses from more than 3,000 community members. Turning that raw data into visual stories in Excel and RStudio is what made me want to work on transportation and public services.\nFour years of work on campus. I worked at the library as a Library Resource Access Aide, helping more than 1,000 students and faculty, and I co-managed the African Music Ensemble (more on that in its own post).\nResearch support. In my last semester I worked as an Institutional Research Assistant, studying how to improve survey participation."
-  },
-  {
-    "objectID": "blogpost/posts/graduation-2026/index.html#graduation-day",
-    "href": "blogpost/posts/graduation-2026/index.html#graduation-day",
-    "title": "From My First Day to Graduation Day",
-    "section": "Graduation day",
-    "text": "Graduation day\n\n\n\n\n\n\nGraduation day, May 2026.\n\n\n\n\n\nI wore a kente stole from the African Music Ensemble, because that group was a big part of my time at Macalester. [Say what the stole means to you, and who was there with you.]"
-  },
-  {
-    "objectID": "blogpost/posts/graduation-2026/index.html#whats-next",
-    "href": "blogpost/posts/graduation-2026/index.html#whats-next",
-    "title": "From My First Day to Graduation Day",
-    "section": "What’s next",
-    "text": "What’s next\nI’m now a Data Operations Intern at The Bernard Group, working on automation and data quality, and I’m looking for data roles where I can keep building on that. [Optional: one line on what you hope to do next.]\n[Closing line: a thank-you to professors, mentors, friends, or family.]"
+    "objectID": "projects/school_projects/Singapore/index.html",
+    "href": "projects/school_projects/Singapore/index.html",
+    "title": "A Case Study on Car‑Lite Urban Design and Mobility Networks in Singapore",
+    "section": "",
+    "text": "Overview\nThis capstone project analyzes how Singapore has implemented a long‑term car‑lite urban mobility strategy to curb the rapid rise of private vehicle ownership and prevent future congestion in a growing city‑state. Using spatial analysis, transportation data, and urban planning concepts, our team evaluated how Singapore integrates pricing policies, land‑use planning, and public transit investments to create a sustainable, efficient mobility network.\n\n\nKey Questions\n\nHow has Singapore used vehicle pricing policies (e.g., COE, ERP) to manage private car demand?\nHow do housing locations relate to train station accessibility?\nHow has public transit ridership evolved over time?\nHow does Singapore’s land‑use planning support car‑lite mobility?\nWhat lessons can other cities learn from Singapore’s approach?\n\n\n\nMethods and Tools\nWe used R for all analysis and visualization, including:\n\nsf — spatial data processing\nggplot2 — statistical and geospatial visualization\nleaflet — interactive mapping\ntidyverse — data wrangling and exploration\n\n\n\nAnalytical Components\nVehicle Pricing Trends: Examined how COE and ERP pricing evolved since the early 2000s and how these policies influenced private vehicle ownership.\nTransit Accessibility Mapping: Built interactive leaflet maps showing proximity between residential zones and MRT stations.\nRidership Trends: Analyzed changes in public transit ridership volume over time.\nLand‑Use Structure: Investigated how Singapore organizes commercial zones, residential areas, and employment centers to encourage transit use.\nSustainable Mobility Strategy: Evaluated how Singapore’s integrated approach reduces emissions, congestion, and reliance on private vehicles.\n\n\nFindings\n\nSingapore’s pricing policies effectively slowed private vehicle growth and Public transit ridership has steadily increased, reflecting improvements in rail, bus, and active mobility infrastructure.\n\n\n\n\nCOE/vehicle price trends\n\n\n\n\n\nPublic transit ridership and vehicle ownership trends\n\n\n\nLand‑use planning reinforces transit use by clustering jobs and amenities around transit corridors.\nResidential areas are strategically located within short distances of MRT stations, making transit a convenient default.\n\n\n\n\nHDB Housing and distance to the nearest MRT station\n\n\n\nThe city’s approach demonstrates how policy + design + infrastructure can work together to create a sustainable mobility ecosystem.\n\n\n\nImpact\nThis project highlights how cities worldwide can reduce car dependency by combining: strategic pricing, high‑quality public transit, thoughtful land‑use planning, accessible active mobility networks. It demonstrates how data‑driven urban planning can support sustainability, reduce emissions, and improve quality of life — especially in rapidly growing cities.\nIn collaboration with: Winnie Shi and Joshua Segebre"
   }
 ]

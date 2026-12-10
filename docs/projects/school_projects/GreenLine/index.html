@@ -2,12 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="A GEE model of how the Green Line light rail relates to income, race, and residential mobility in Ramsey County.">
 
-<title>Projects</title>
+<title>Longitudinal Study of the Impacts of St.&nbsp;Paul’s Green Line on the Surrounding Population – Iris Fokam</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,25 +30,22 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<script src="site_libs/quarto-listing/list.min.js"></script>
-<script src="site_libs/quarto-listing/quarto-listing.js"></script>
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-51dce05e52bd3aa741bde692a3fa3396.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-97b51ad76223a86cde45d1456bbb6bcf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -75,75 +73,22 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script>
 
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
 
-    const options = {
-      valueNames: ['listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description","listing-categories"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  </script>
-
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
-
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="../../../styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+  <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">Iris Fokam</span>
+    </a>
+  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
@@ -151,22 +96,26 @@ window.Quarto = {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
+    <a class="nav-link" href="../../../index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-school-projects" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">School Projects</span>
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-projects" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Projects</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-school-projects">    
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-projects">    
         <li>
-    <a class="dropdown-item" href="./projects.html">
- <span class="dropdown-text">Projects</span></a>
+    <a class="dropdown-item" href="../../../school_projects.html">
+ <span class="dropdown-text">School Projects</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../independent_projects.html">
+ <span class="dropdown-text">Independent Projects</span></a>
   </li>  
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link" href="./blogposts.html"> 
+    <a class="nav-link" href="../../../blogpost/blogposts.html"> 
 <span class="menu-text">Blogposts</span></a>
   </li>  
 </ul>
@@ -175,139 +124,119 @@ window.Quarto = {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
-    <div class="container-fluid d-flex">
-      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-        <i class="bi bi-layout-text-sidebar-reverse"></i>
-      </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./projects.html">Projects</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
-        </a>
-    </div>
-  </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block default page-columns page-full">
-  <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-body">
-      <h1 class="title">Projects</h1>
-                      </div>
-  </div>
-    
-  
-  <div class="quarto-title-meta column-body">
-
-      
-    
-      
-    </div>
-    
-  
-  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
-    <div class="sidebar-menu-container"> 
-    <ul class="list-unstyled mt-1">
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./projects.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Projects</span></a>
-  </div>
-</li>
-    </ul>
-    </div>
-</nav>
-<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(2)</span></div></div></div>
-<!-- main -->
-<main class="content quarto-banner-title-block column-body" id="quarto-document-content">
-
-
-
-
-
-
-
-
-
-<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-title" data-direction="asc">
-        Title
-      </option>
-      <option value="listing-author" data-direction="asc">
-        Author
-      </option>
-    </select>
-  </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#data-and-methods" id="toc-data-and-methods" class="nav-link" data-scroll-target="#data-and-methods">Data and Methods</a></li>
+  <li><a href="#exploratory-look" id="toc-exploratory-look" class="nav-link" data-scroll-target="#exploratory-look">Exploratory Look</a></li>
+  <li><a href="#key-findings" id="toc-key-findings" class="nav-link" data-scroll-target="#key-findings">Key Findings</a></li>
+  <li><a href="#products" id="toc-products" class="nav-link" data-scroll-target="#products">Products</a></li>
+  <li><a href="#credits" id="toc-credits" class="nav-link" data-scroll-target="#credits">Credits</a></li>
+  </ul>
+</nav>
     </div>
+<!-- main -->
+<div class="quarto-about-solana column-body">
+  <div class="about-entity">
+    <div class="entity-contents">
+      <header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Longitudinal Study of the Impacts of St.&nbsp;Paul’s Green Line on the Surrounding Population</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">R</div>
+    <div class="quarto-category">Longitudinal Data</div>
+    <div class="quarto-category">Transit</div>
+    <div class="quarto-category">Census Data</div>
+  </div>
+  </div>
+<div>
+  <div class="description">
+    A GEE model of how the Green Line light rail relates to income, race, and residential mobility in Ramsey County.
+  </div>
 </div>
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1789697773208" data-listing-reading-time-sort="2" data-listing-word-count-sort="226">
-<a href="./projects/school_projects/MNdemographics/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/school_projects/MNdemographics/county.png" class="thumbnail-image card-img" style="height: 150px;" alt="Screenshot of Shiny App.">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Income and Racial Shifts in Minnesota
-</h5>
-<div class="card-text listing-description delink">
-<p>An R/Shiny app that visualizes how MN demographic shifts correlate with income changes.</p>
-</div>
-<div class="card-attribution card-text-small start">
-<div class="listing-author">
+<div class="quarto-title-meta">
+  </div>
+</header> 
+      <div class="about-contents"><main class="content" id="quarto-document-content">
 
+<section id="overview" class="level3">
+<h3 data-anchor-id="overview">Overview</h3>
+<p>When the Green Line opened in 2014, it connected downtown Minneapolis and Saint Paul along a 9.8-mile central corridor. Transit investment like this can bring jobs and new development, but it can also push up rents and displace the people who already live nearby. For STAT 452 (Correlated Data) at Macalester College, <a href="https://github.com/jr1591">Julia Ross</a> and I studied whether the Green Line changed how income, race, and residential mobility relate to each other in Ramsey County, in ways consistent with gentrification.</p>
+<p><strong>Research question:</strong> Did the construction of the Green Line change the relationship between income, race, and mobility in ways that disproportionately affected the Black community in those areas?</p>
+<p>We focused on Ramsey County because we know the area well. In the map below, the dark shaded census tracts are the ones closest to the Green Line, and the white tracts are the rest of the county.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="greenline_in_ramsey.png" class="img-fluid figure-img" alt="Map of Ramsey County census tracts. A band of dark-shaded tracts along the Green Line corridor is labeled Green Line Zone, and the remaining tracts are white."></p>
+<figcaption>Ramsey County census tracts, with the tracts closest to the Green Line shaded.</figcaption>
+</figure>
 </div>
+</section>
+<section id="data-and-methods" class="level3">
+<h3 data-anchor-id="data-and-methods">Data and Methods</h3>
+<ul>
+<li><strong>Data:</strong> American Community Survey 5-year estimates for 2010, 2014, and 2019 (before, during, and after construction), pulled with the <code>tidycensus</code> R package at the census-tract level. Station locations came from the Metropolitan Council, and we used them to flag the tracts closest to the line.</li>
+<li><strong>Outcome:</strong> the proportion of residents who reported living in the same house as the year before (our measure of mobility).</li>
+<li><strong>Predictors:</strong> year, proximity to the Green Line, racial composition, median household income, labor force participation, and public transit use. Counts were converted to proportions.</li>
+<li><strong>Model:</strong> a Generalized Estimating Equation (GEE) with an AR(1) correlation structure. We chose GEE over a mixed-effects model because it makes fewer assumptions and gives a more relevant interpretation for our question, and AR(1) because it had smaller robust standard errors and its model and robust standard errors were closer together.</li>
+<li><strong>Tools:</strong> R and <code>tidycensus</code>.</li>
+</ul>
+</section>
+<section id="exploratory-look" class="level3">
+<h3 data-anchor-id="exploratory-look">Exploratory Look</h3>
+<p>Before modeling, we compared mobility across tracts grouped by the share of Black residents. In the raw data, tracts with a larger share of Black residents tend to have a lower share of residents staying in the same house, and the group of tracts with more than 60% Black residents is very small (a single flat line in 2014 and 2019). The model then adjusts for the other variables, which is why its results can look different from this plot.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="mobility_vs_race.png" class="img-fluid figure-img" alt="Boxplots of the percent of residents living in the same house as the year before, in three panels for 2010, 2014, and 2019, with boxes for tracts that are 5% or less, 5 to 15%, 15 to 60%, and more than 60% Black."></p>
+<figcaption>Share of residents in the same house as the year before, by the Black share of the tract, in 2010, 2014, and 2019.</figcaption>
+</figure>
 </div>
+</section>
+<section id="key-findings" class="level3">
+<h3 data-anchor-id="key-findings">Key Findings</h3>
+<p>Seven relationships were statistically significant at the 0.05 level. The main ones:</p>
+<ul>
+<li><strong>Time and the Green Line:</strong> Compared to 2010, tracts had on average about 2% fewer residents living in the same house as the year before in both 2014 and 2019. Once proximity is considered, the direction flips for 2014: tracts close to the Green Line had about 4.3% more people staying put than tracts farther away.</li>
+<li><strong>Race:</strong> Tracts that were more than 60% Black had on average 14% more people living in the same house as the year before than tracts that were 5% Black or less. The link between income and staying put was significantly weaker in those tracts.</li>
+<li><strong>Income and labor force:</strong> Both were significantly associated with mobility, although the income effect per dollar was very small.</li>
+</ul>
+<p>Overall, our model provides evidence consistent with gentrification dynamics. Because the Green Line is now being extended south, we hope more support is put in place for the families who will be affected. The main limitation is that the data aggregate three 5-year periods instead of individual years, so we can see patterns over time but not exactly when people moved. Many of our coefficient estimates were also small. We also avoid linking correlation with causation.</p>
+<p>As a check on the model, the residuals fall fairly evenly above and below zero, apart from slight overprediction at high fitted values.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="residual_vs_predicted.png" class="img-fluid figure-img" alt="Scatterplot of residuals against predicted mobility, with residuals scattered around zero and a smooth curve that stays near zero and dips slightly at the highest predicted values."></p>
+<figcaption>Residuals versus predicted mobility for the final model.</figcaption>
+</figure>
 </div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1789697773212" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
-<a href="./projects/school_projects/Singapore/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./projects/school_projects/Singapore/hdb.png" class="thumbnail-image card-img" style="height: 150px;" alt="Screenshot of Shiny App.">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Ditch the car for the bus
-</h5>
-<div class="card-text listing-description delink">
-<p>An Interplay between private and public transportation in Singapore</p>
-</div>
-<div class="card-attribution card-text-small start">
-<div class="listing-author">
+</section>
+<section id="products" class="level3">
+<h3 data-anchor-id="products">Products</h3>
+<ul>
+<li><a href="Green_Line_report.pdf">Read the full report (PDF)</a></li>
+<li><a href="Green_Line_presentation.pdf">View the presentation slides (PDF)</a></li>
+</ul>
+</section>
+<section id="credits" class="level3">
+<h3 data-anchor-id="credits">Credits</h3>
+<p>This project was completed with <a href="https://github.com/jr1591">Julia Ross</a> (<a href="https://github.com/jr1591">jr1591</a>) and <a href="https://github.com/IrisFokam">Iris Fokam</a>. Thank you to Brianna Heggeseth for teaching the course and helping us choose a topic and refine our variables and model. The presentation template was created by Slidesgo, with icons by Flaticon and infographics and images by Freepik.</p>
 
+
+</section>
+</main></div>
+    </div>
+    <img src="mobility_vs_race.png" alt="Boxplots of the share of residents living in the same house as the year before, by the Black share of the census tract, in 2010, 2014, and 2019." class="about-image
+  rounded " style="width: 15em;">
+  </div>
 </div>
-</div>
-</div>
-</div></a>
-</div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+ <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     

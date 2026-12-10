@@ -8,14 +8,13 @@ about:
   image: trend.png
 ---
 
-
 In collaboration with two classmates, my main research question for this project is "How do shifts in racial and ethnic population demographics correlate with income changes across Minnesota counties over the past decade?". Through this project, we tried to explore how economic gaps among racial and ethnic groups might affect income levels and access to economic opportunities, and by doing so, highlight any economic challenges faced by diverse communities, and provide insights for policies that promote inclusion and equity.
 
-Key findings: 
+Key findings:
 
-- There is a relatively bigger jump in income for Minnesotan counties from the year 2019 to 2020, 
+- There is a relatively bigger jump in income for Minnesotan counties from the year 2019 to 2020,
 
-- The degree to which the racial composition of counties with higher per capita income changes is relatively lower than that of the low per capita income counties, and 
+- The degree to which the racial composition of counties with higher per capita income changes is relatively lower than that of the low per capita income counties, and
 
 - Overall, there as been an increase in per capita income since 2012, but the graph shows a drop from 2021 to 2022.
 

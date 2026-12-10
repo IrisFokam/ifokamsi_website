@@ -1,21 +1,11 @@
 [
   {
-    "listing": "/projects.html",
-    "items": [
-      "/projects/school_projects/MNdemographics/index.html",
-      "/projects/school_projects/Singapore/index.html"
-    ]
-  },
-  {
     "listing": "/school_projects.html",
     "items": [
+      "/projects/school_projects/GreenLine/index.html",
       "/projects/school_projects/MNdemographics/index.html",
       "/projects/school_projects/Singapore/index.html"
     ]
-  },
-  {
-    "listing": "/independent_projects.html",
-    "items": []
   },
   {
     "listing": "/blogpost/blogposts.html",
@@ -24,5 +14,9 @@
       "/blogpost/posts/graduation-2026/index.html",
       "/blogpost/posts/african-music-ensemble/index.html"
     ]
+  },
+  {
+    "listing": "/independent_projects.html",
+    "items": []
   }
 ]

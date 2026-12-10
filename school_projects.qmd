@@ -4,7 +4,7 @@ listing:
   contents: projects/school_projects
   sort: "title desc"
   type: grid
-  grid-columns: 3
+  grid-columns: 4
   categories: true
   sort-ui: true
   filter-ui: true
