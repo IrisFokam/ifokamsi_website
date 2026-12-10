@@ -126,5 +126,40 @@
     "title": "Iris Fokam Signe",
     "section": "Get in Touch",
     "text": "Get in Touch\nEmail: irisfokam2@gmail.com"
+  },
+  {
+    "objectID": "blogpost/blogposts.html",
+    "href": "blogpost/blogposts.html",
+    "title": "Blogposts",
+    "section": "",
+    "text": "My Summer as a Data Operations Intern at The Bernard Group\n\n\n\nInternship\n\nData Operations\n\nThe Bernard Group\n\n\n\nWhat I’m learning about automation, data quality, and Agile teamwork in Chanhassen, MN.\n\n\n\n\n\nSep 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nFrom My First Day to Graduation Day\n\n\n\nMacalester\n\nGraduation\n\nReflections\n\n\n\nFour years at Macalester, from a first-day photo frame to a kente stole in May 2026.\n\n\n\n\n\nMay 31, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nThree Years with the African Music Ensemble\n\n\n\nMacalester\n\nMusic\n\nAfrican Music Ensemble\n\n\n\nCo-managing, performing, and finding community at Macalester.\n\n\n\n\n\nApr 30, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "blogpost/posts/bernard-group-internship/index.html",
+    "href": "blogpost/posts/bernard-group-internship/index.html",
+    "title": "My Summer as a Data Operations Intern at The Bernard Group",
+    "section": "",
+    "text": "Since June 2026 I’ve been a Data Operations Intern at The Bernard Group in Chanhassen, Minnesota. [One sentence on how you found the role and what drew you to it.]"
+  },
+  {
+    "objectID": "blogpost/posts/bernard-group-internship/index.html#what-i-work-on",
+    "href": "blogpost/posts/bernard-group-internship/index.html#what-i-work-on",
+    "title": "My Summer as a Data Operations Intern at The Bernard Group",
+    "section": "What I work on",
+    "text": "What I work on\nMy work sits at the point where messy data meets everyday operations:\n\nAutomating data preparation. I use Power Query to automate recurring data prep and validation, which cut about 5 hours of manual processing each week.\nData quality. I clean and check large datasets with Excel Pivot Tables, formulas, and macros so the numbers people rely on are accurate.\nJira workflows. I configure and tune Jira workflow automations to make project tracking more accurate and efficient.\nAgile teamwork. I work with cross-functional teams in Agile Scrum, helping prioritize work, track progress, and share status updates.\nFile migration. I support large document and file migration projects, keeping records organized so teams can find what they need.\n\n[Pick one project and tell a short story: the problem, what you tried, what changed.]"
+  },
+  {
+    "objectID": "blogpost/posts/bernard-group-internship/index.html#giving-back-feed-my-starving-children",
+    "href": "blogpost/posts/bernard-group-internship/index.html#giving-back-feed-my-starving-children",
+    "title": "My Summer as a Data Operations Intern at The Bernard Group",
+    "section": "Giving back: Feed My Starving Children",
+    "text": "Giving back: Feed My Starving Children\n\n\n\n\n\n\nOur intern group after a volunteer shift with Feed My Starving Children.\n\n\n\n\n\nOne of my favorite days was volunteering with Feed My Starving Children (FMSC) with the other interns. By the end of our shift, the screen showed 64 boxes packed, 36,864 meals, and enough to feed 100 kids for a year. [Add what the shift was like, and what it was like to see that number come up.]\nAs a data person, I liked how the whole thing was measured: every box counted, and the impact was visible in numbers. [Optional: connect this to your interest in using data to serve people.]"
+  },
+  {
+    "objectID": "blogpost/posts/bernard-group-internship/index.html#what-im-taking-away",
+    "href": "blogpost/posts/bernard-group-internship/index.html#what-im-taking-away",
+    "title": "My Summer as a Data Operations Intern at The Bernard Group",
+    "section": "What I’m taking away",
+    "text": "What I’m taking away\n\n[Something you learned about working on a team.]\n[Something you learned about automation or data quality.]\n[A skill you want to keep building.]\n\n[Closing line about what you hope to do next.]"
   }
 ]

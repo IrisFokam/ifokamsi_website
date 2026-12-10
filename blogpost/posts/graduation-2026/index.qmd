@@ -1,0 +1,42 @@
+---
+title: "From My First Day to Graduation Day"
+description: "Four years at Macalester, from a first-day photo frame to a kente stole in May 2026."
+date: "2026-05-31"
+categories: [Macalester, Graduation, Reflections]
+image: gradpic.jpg
+---
+
+<!-- DRAFT: bracketed items [like this] are placeholders for you to fill in or replace. -->
+
+In May 2026 I graduated from Macalester College with a B.A. in Data Science and a minor in Economics. [One sentence on how it felt: the day, the people, the weather.]
+
+## Where it started
+
+::: {layout="[[1]]"}
+![My first day of college: a photo frame, a lot of grass, and no idea what was coming.](first-day-of-college.jpg){fig-alt="Iris holding a cardboard 'First day of College' photo frame on a sunny lawn on campus." width="50%"}
+:::
+
+I took this photo on my first day of college. Before Macalester, I knew little about the ways data can be used well, especially in service of people. [Add one or two sentences about what you expected from college and where you were coming from.]
+
+## What happened in between
+
+A few things I'm proud of from these years:
+
+- **Coursework that changed how I think.** Machine Learning, Correlated Data, Statistical Theory, and Intermediate Data Science pushed me from "using data" to understanding why methods work. [Pick one class and say why it stuck with you.]
+- **Work that put data in front of real people.** As a Survey Intern at Metro Transit, I helped plan survey projects and collected responses from more than 3,000 community members. Turning that raw data into visual stories in Excel and RStudio is what made me want to work on transportation and public services.
+- **Four years of work on campus.** I worked at the library as a Library Resource Access Aide, helping more than 1,000 students and faculty, and I co-managed the African Music Ensemble (more on that in [its own post](../african-music-ensemble/index.qmd)).
+- **Research support.** In my last semester I worked as an Institutional Research Assistant, studying how to improve survey participation.
+
+## Graduation day
+
+::: {layout="[[1]]"}
+![Graduation day, May 2026.](gradpic.jpg){fig-alt="Iris in a black cap and gown wearing a kente-cloth stole reading African Music Ensemble, standing in front of a brick building." width="35%"}
+:::
+
+I wore a kente stole from the African Music Ensemble, because that group was a big part of my time at Macalester. [Say what the stole means to you, and who was there with you.]
+
+## What's next
+
+I'm now a Data Operations Intern at The Bernard Group, working on automation and data quality, and I'm looking for data roles where I can keep building on that. [Optional: one line on what you hope to do next.]
+
+[Closing line: a thank-you to professors, mentors, friends, or family.]

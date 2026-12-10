@@ -1,0 +1,35 @@
+---
+title: "Three Years with the African Music Ensemble"
+description: "Co-managing, performing, and finding community at Macalester."
+date: "2026-04-30"
+categories: [Macalester, Music, African Music Ensemble]
+image: ame-group.jpg
+---
+
+<!-- DRAFT: bracketed items [like this] are placeholders for you to fill in or replace. -->
+
+From September 2023 to May 2026, I was part of the [African Music Ensemble](https://www.macalester.edu/music/ensembles/africanmusicensemble/) at Macalester College, and for that time I served as its co-manager. [One or two sentences on how you first joined and what the ensemble is.]
+
+![The ensemble after a performance.](ame-group.jpg){fig-alt="A large group of students in matching colorful African wax-print outfits posing together on a wooden stage." width="85%"}
+
+## What the work looked like
+
+Behind every performance is a lot of coordination. As co-manager, I:
+
+- kept attendance and participation records for 30+ students, and made sure grading documentation was accurate,
+- managed inventory records and administrative processes,
+- coordinated scheduling and logistics for rehearsals and performances.
+
+[Share a moment you remember from a rehearsal or a concert, such as a piece you loved or a challenge the group got through together.]
+
+## Why it mattered to me
+
+[This is the heart of the post. Some questions to answer: What does this music mean to you? How did the ensemble connect to home? What did you learn from leading a group of your peers?]
+
+I also noticed how much of this role was data work in disguise: records, schedules, and logistics that had to be accurate for a group of 30+ people to run smoothly. [Optional: connect that to your data career.]
+
+## Thank you
+
+[Thank the director, co-managers, and fellow members, and say what you'll carry with you.]
+
+I wore the ensemble's kente stole at my graduation (see [my graduation post](../graduation-2026/index.qmd)).

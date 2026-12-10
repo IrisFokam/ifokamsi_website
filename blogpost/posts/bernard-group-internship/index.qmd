@@ -1,0 +1,43 @@
+---
+title: "My Summer as a Data Operations Intern at The Bernard Group"
+description: "What I'm learning about automation, data quality, and Agile teamwork in Chanhassen, MN."
+date: "2026-09-01"
+categories: [Internship, Data Operations, The Bernard Group]
+image: interns-at-bernard-group.jpg
+---
+
+<!-- DRAFT: bracketed items [like this] are placeholders for you to fill in or replace. -->
+
+Since June 2026 I've been a Data Operations Intern at The Bernard Group in Chanhassen, Minnesota. [One sentence on how you found the role and what drew you to it.]
+
+![The intern group outside The Bernard Group.](interns-at-bernard-group.jpg){fig-alt="A group of about a dozen interns standing together on the grass in front of The Bernard Group sign." width="80%"}
+
+## What I work on
+
+My work sits at the point where messy data meets everyday operations:
+
+- **Automating data preparation.** I use Power Query to automate recurring data prep and validation, which cut about 5 hours of manual processing each week.
+- **Data quality.** I clean and check large datasets with Excel Pivot Tables, formulas, and macros so the numbers people rely on are accurate.
+- **Jira workflows.** I configure and tune Jira workflow automations to make project tracking more accurate and efficient.
+- **Agile teamwork.** I work with cross-functional teams in Agile Scrum, helping prioritize work, track progress, and share status updates.
+- **File migration.** I support large document and file migration projects, keeping records organized so teams can find what they need.
+
+[Pick one project and tell a short story: the problem, what you tried, what changed.]
+
+## Giving back: Feed My Starving Children
+
+::: {layout="[[1]]"}
+![Our intern group after a volunteer shift with Feed My Starving Children.](fmsc-volunteering.jpg){fig-alt="A group of interns posing in front of a screen showing the results of a volunteer packing session: 64 boxes, 36,864 meals, and 100 kids fed for a year." width="80%"}
+:::
+
+One of my favorite days was volunteering with Feed My Starving Children (FMSC) with the other interns. By the end of our shift, the screen showed 64 boxes packed, 36,864 meals, and enough to feed 100 kids for a year. [Add what the shift was like, and what it was like to see that number come up.]
+
+As a data person, I liked how the whole thing was measured: every box counted, and the impact was visible in numbers. [Optional: connect this to your interest in using data to serve people.]
+
+## What I'm taking away
+
+- [Something you learned about working on a team.]
+- [Something you learned about automation or data quality.]
+- [A skill you want to keep building.]
+
+[Closing line about what you hope to do next.]

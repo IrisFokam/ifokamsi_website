@@ -10,7 +10,8 @@ website:
       - href: index.qmd
         text: Home
       - sidebar:projects
-      - blogposts.qmd
+      - href: blogpost/blogposts.qmd
+        text: Blogposts
       
   sidebar:
     - id: projects

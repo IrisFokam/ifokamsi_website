@@ -16,5 +16,13 @@
   {
     "listing": "/independent_projects.html",
     "items": []
+  },
+  {
+    "listing": "/blogpost/blogposts.html",
+    "items": [
+      "/blogpost/posts/bernard-group-internship/index.html",
+      "/blogpost/posts/graduation-2026/index.html",
+      "/blogpost/posts/african-music-ensemble/index.html"
+    ]
   }
 ]
