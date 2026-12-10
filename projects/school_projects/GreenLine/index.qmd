@@ -1,0 +1,56 @@
+---
+title: "Longitudinal Study of the Impacts of St. Paul's Green Line on the Surrounding Population"
+description: "A GEE model of how the Green Line light rail relates to income, race, and residential mobility in Ramsey County."
+image: mobility_vs_race.png
+image-alt: "Boxplots of the share of residents living in the same house as the year before, by the Black share of the census tract, in 2010, 2014, and 2019."
+categories: [R, Longitudinal Data, Transit, Census Data]
+about:
+  template: solana
+---
+
+### Overview
+
+When the Green Line opened in 2014, it connected downtown Minneapolis and Saint Paul along a 9.8-mile central corridor. Transit investment like this can bring jobs and new development, but it can also push up rents and displace the people who already live nearby. For STAT 452 (Correlated Data) at Macalester College, [Julia Ross](https://github.com/jr1591) and I studied whether the Green Line changed how income, race, and residential mobility relate to each other in Ramsey County, in ways consistent with gentrification.
+
+**Research question:** Did the construction of the Green Line change the relationship between income, race, and mobility in ways that disproportionately affected the Black community in those areas?
+
+We focused on Ramsey County because we know the area well. In the map below, the dark shaded census tracts are the ones closest to the Green Line, and the white tracts are the rest of the county.
+
+![Ramsey County census tracts, with the tracts closest to the Green Line shaded.](greenline_in_ramsey.png){fig-alt="Map of Ramsey County census tracts. A band of dark-shaded tracts along the Green Line corridor is labeled Green Line Zone, and the remaining tracts are white."}
+
+### Data and Methods
+
+- **Data:** American Community Survey 5-year estimates for 2010, 2014, and 2019 (before, during, and after construction), pulled with the `tidycensus` R package at the census-tract level. Station locations came from the Metropolitan Council, and we used them to flag the tracts closest to the line.
+- **Outcome:** the proportion of residents who reported living in the same house as the year before (our measure of mobility).
+- **Predictors:** year, proximity to the Green Line, racial composition, median household income, labor force participation, and public transit use. Counts were converted to proportions.
+- **Model:** a Generalized Estimating Equation (GEE) with an AR(1) correlation structure. We chose GEE over a mixed-effects model because it makes fewer assumptions and gives a more relevant interpretation for our question, and AR(1) because it had smaller robust standard errors and its model and robust standard errors were closer together.
+- **Tools:** R and `tidycensus`.
+
+### Exploratory Look
+
+Before modeling, we compared mobility across tracts grouped by the share of Black residents. In the raw data, tracts with a larger share of Black residents tend to have a lower share of residents staying in the same house, and the group of tracts with more than 60% Black residents is very small (a single flat line in 2014 and 2019). The model then adjusts for the other variables, which is why its results can look different from this plot.
+
+![Share of residents in the same house as the year before, by the Black share of the tract, in 2010, 2014, and 2019.](mobility_vs_race.png){fig-alt="Boxplots of the percent of residents living in the same house as the year before, in three panels for 2010, 2014, and 2019, with boxes for tracts that are 5% or less, 5 to 15%, 15 to 60%, and more than 60% Black."}
+
+### Key Findings
+
+Seven relationships were statistically significant at the 0.05 level. The main ones:
+
+- **Time and the Green Line:** Compared to 2010, tracts had on average about 2% fewer residents living in the same house as the year before in both 2014 and 2019. Once proximity is considered, the direction flips for 2014: tracts close to the Green Line had about 4.3% more people staying put than tracts farther away.
+- **Race:** Tracts that were more than 60% Black had on average 14% more people living in the same house as the year before than tracts that were 5% Black or less. The link between income and staying put was significantly weaker in those tracts.
+- **Income and labor force:** Both were significantly associated with mobility, although the income effect per dollar was very small.
+
+Overall, our model provides evidence consistent with gentrification dynamics. Because the Green Line is now being extended south, we hope more support is put in place for the families who will be affected. The main limitation is that the data aggregate three 5-year periods instead of individual years, so we can see patterns over time but not exactly when people moved. Many of our coefficient estimates were also small. We also avoid linking correlation with causation.
+
+As a check on the model, the residuals fall fairly evenly above and below zero, apart from slight overprediction at high fitted values.
+
+![Residuals versus predicted mobility for the final model.](residual_vs_predicted.png){fig-alt="Scatterplot of residuals against predicted mobility, with residuals scattered around zero and a smooth curve that stays near zero and dips slightly at the highest predicted values."}
+
+### Products
+
+- [Read the full report (PDF)](Green_Line_report.pdf)
+- [View the presentation slides (PDF)](Green_Line_presentation.pdf)
+
+### Credits
+
+This project was completed with [Julia Ross](https://github.com/jr1591) ([jr1591](https://github.com/jr1591)) and [Iris Fokam](https://github.com/IrisFokam). Thank you to Brianna Heggeseth for teaching the course and helping us choose a topic and refine our variables and model. The presentation template was created by Slidesgo, with icons by Flaticon and infographics and images by Freepik.
