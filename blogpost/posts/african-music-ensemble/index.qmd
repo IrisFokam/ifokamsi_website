@@ -6,30 +6,18 @@ categories: [Macalester, Music, African Music Ensemble]
 image: ame-group.jpg
 ---
 
-<!-- DRAFT: bracketed items [like this] are placeholders for you to fill in or replace. -->
+From September 2022 to May 2026, I was part of the [African Music Ensemble](https://www.macalester.edu/music/ensembles/africanmusicensemble/) at Macalester College, and later on served as its co-manager. I had just come to the United states and was finding ways to quickly adapts to my new environments when I heard about this group on campus. The amazing people I met there helped me navigate my academic and social life all while feeling at home. I took the job as a co-manager, so I could give to the group as much as it gave to me.
 
-From September 2023 to May 2026, I was part of the [African Music Ensemble](https://www.macalester.edu/music/ensembles/africanmusicensemble/) at Macalester College, and for that time I served as its co-manager. [One or two sentences on how you first joined and what the ensemble is.]
-
-![The ensemble after a performance.](ame-group.jpg){fig-alt="A large group of students in matching colorful African wax-print outfits posing together on a wooden stage." width="85%"}
-
-## What the work looked like
-
-Behind every performance is a lot of coordination. As co-manager, I:
-
-- kept attendance and participation records for 30+ students, and made sure grading documentation was accurate,
-- managed inventory records and administrative processes,
-- coordinated scheduling and logistics for rehearsals and performances.
-
-[Share a moment you remember from a rehearsal or a concert, such as a piece you loved or a challenge the group got through together.]
+![The ensemble after a Spring 2024 performance.](ame-group.jpg){fig-alt="A large group of students in matching colorful African wax-print outfits posing together on a wooden stage." width="85%"}
 
 ## Why it mattered to me
 
-[This is the heart of the post. Some questions to answer: What does this music mean to you? How did the ensemble connect to home? What did you learn from leading a group of your peers?]
+The music we perform is mostly from Ghana, composed by our instructor Sowah Mensah, While in the group, I acted a lead singer and substitude drummer for most of the pieces we performed. We also went on tour in different states to share this music with teachers and their students, and to build even stronger bonds among ourselves. We generally performed with w variety of instruments, including but not limited to Marimbas, Ghanaian drums, flutes, and xylophones (Gills).
 
-I also noticed how much of this role was data work in disguise: records, schedules, and logistics that had to be accurate for a group of 30+ people to run smoothly. [Optional: connect that to your data career.]
+My most memorable moment was when we went on tour to Warroad in Noth Minnesota in January, and almost half the group caught a cold including myself. We all didi all we could to get through all the performances and activities, singing and dancing as we would any day, and pushing through the sickness. This community is as welcoming as it gets, and I am very lucky to have been a part of them.
 
 ## Thank you
 
-[Thank the director, co-managers, and fellow members, and say what you'll carry with you.]
+Thank you immensely Mr. Sowah Mensah and all my Co-Managers for an amazing college experience.
 
 I wore the ensemble's kente stole at my graduation (see [my graduation post](../graduation-2026/index.qmd)).
